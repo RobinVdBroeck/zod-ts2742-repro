@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "strict": true,
+        "declaration": true,
+        "module": "node20",
+        "moduleResolution": "node16",
+        "outDir": "dist",
+    },
+    "include": ["src"]
+}

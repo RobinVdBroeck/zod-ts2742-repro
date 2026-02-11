@@ -1,0 +1,12 @@
+{
+    "name": "zod-ts2742-repro",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "build": "tsc"
+    },
+    "dependencies": {
+        "typescript": "~5.9.2",
+        "zod": "4.3.6"
+    }
+}
